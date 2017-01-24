@@ -13,4 +13,4 @@ This folder is not to be modified and should remain empty to avoid any errors.
 In this folder you need to paste the USB 3 driver you would like to install. The folder called _Drivers_ is the one that should be pasted in. So the path should be _workspaceFolder\driver\Drivers_.
 
 ### Install.wim and boot.wim
-These two files are found inside the .ISO file of your operating system setup. They're located in the _source_ folder inside that.
+These two files are found inside the .ISO file of your operating system setup. They're located in the _sources_ folder inside that.
