@@ -1,4 +1,3 @@
-# Start
 | Content |
 |:--------:|
 | [Setup](#) |
