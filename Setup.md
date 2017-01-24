@@ -1,3 +1,5 @@
+[<- Back to start](home)
+
 # Setup
 In order to use this tool, you will have to manually create a _workspace_.
 
