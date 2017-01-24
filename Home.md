@@ -1,4 +1,4 @@
 | Content |
 |:--------:|
 | [Setup](setup) |
-| [Usage](#) |
+| [Usage](usage) |
