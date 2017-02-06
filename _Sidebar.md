@@ -1,0 +1,1 @@
+This wiki is just a basic tutorial of how to use the software. It might not be as easy to understand if you have minimal experience with windows installation and ISO files.
